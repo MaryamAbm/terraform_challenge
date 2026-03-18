@@ -1,0 +1,21 @@
+### Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+lab-key-new.pem
+
+# Local overrides / sensitive
+terraform.tfvars
+*.pem
+
+# Terraform lock info (should never be committed)
+.terraform.tfstate.lock.info
+
+### OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Accidental SSH artifacts
+ubuntu@*
